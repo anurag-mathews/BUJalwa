@@ -86,3 +86,6 @@ Open your bash console and enter:
 cd /home/BUJalwa/BUJalwa
 git pull
 ```
+
+## Try it
+**https://bujalwa.pythonanywhere.com/**
